@@ -26850,5 +26850,47 @@
     "commit_from": "web",
     "created_at": "1797510453",
     "length": 38
+  },
+  {
+    "id": 13742,
+    "uuid": "ee080443-bc24-4214-950e-3542509a7516",
+    "hitokoto": "我不再迷茫，思念是唯一的行囊；满天的星光，有一颗是你的愿望。",
+    "type": "g",
+    "from": "你从未离去",
+    "from_who": "白挺",
+    "creator": "kuijiajie",
+    "creator_uid": 21427,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797858197",
+    "length": 30
+  },
+  {
+    "id": 13743,
+    "uuid": "7e2399ad-4602-4b82-bc70-5d1590e5d112",
+    "hitokoto": "They say they'll give you all that you want, and I'll be waiting in the shadow of the sun.",
+    "type": "g",
+    "from": "Shadow of the Sun",
+    "from_who": "Max Elto",
+    "creator": "kuijiajie",
+    "creator_uid": 21427,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797858415",
+    "length": 90
+  },
+  {
+    "id": 13744,
+    "uuid": "ead93308-d8b2-442d-95cb-20e125b9673a",
+    "hitokoto": "No matter how desperate we are, Burning like the blood inside my heart.",
+    "type": "g",
+    "from": "凹凸世界新生OP-流星",
+    "from_who": "林方舟",
+    "creator": "kuijiajie",
+    "creator_uid": 21427,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797859739",
+    "length": 71
   }
 ]
